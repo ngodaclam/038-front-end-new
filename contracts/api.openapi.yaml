@@ -1,0 +1,43 @@
+openapi: 3.1.0
+info:
+  title: SLABAI Frontend Mock API
+  version: 0.1.0
+servers:
+  - url: /api
+paths:
+  /auth/request-code:
+    post:
+      summary: Request a mocked OTP
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [email, intent]
+              properties:
+                email: { type: string, format: email }
+                intent: { type: string, enum: [register, login] }
+      responses:
+        '200':
+          description: OTP requested
+  /auth/verify-code:
+    post:
+      summary: Verify a mocked OTP
+      responses:
+        '200': { description: Mock session created }
+  /plan/preferences:
+    get: { summary: Read plan preferences, responses: { '200': { description: OK } } }
+    put: { summary: Save plan preferences, responses: { '200': { description: Saved } } }
+  /plan/generate:
+    post: { summary: Generate a mocked plan, responses: { '200': { description: Generated } } }
+  /calendar:
+    get: { summary: Read workouts in a date range, responses: { '200': { description: OK } } }
+  /insights/pace-profile:
+    get: { summary: Read mocked pace profile, responses: { '200': { description: OK } } }
+  /community/feed:
+    get: { summary: Read mocked activity feed, responses: { '200': { description: OK } } }
+  /integrations:
+    get: { summary: List mocked integrations, responses: { '200': { description: OK } } }
+  /help/categories:
+    get: { summary: List help categories, responses: { '200': { description: OK } } }

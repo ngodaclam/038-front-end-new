@@ -1,0 +1,19 @@
+{
+  "name": "SLABAI Codex Frontend Package",
+  "version": "1.0.0",
+  "generatedAt": "2026-06-24T10:37:35.677151+00:00",
+  "screenCount": 19,
+  "missingScreenCount": 4,
+  "sourceSummary": {
+    "figma": "design/source/SLABAI.fig",
+    "flowPdf": "design/source/SLABAI_Product_Flow.pdf",
+    "screens": "design/screens/",
+    "logo": "design/assets/SLABAI-Logo.png"
+  },
+  "knownIssues": [
+    "Missing Dashboard/Roadmap/Import Data/Preferences screenshots",
+    "Only one logo PNG asset",
+    "Review screenshot originally mirrored",
+    "Reference-brand text must be replaced with SLABAI"
+  ]
+}
